@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1>BMI Calculator</h1>
+            <p>Created by Sayam</p>
+
+            <input type="number" id="height" placeholder="Enter your height (cm)" required>
+            <input type="number" id="weight" placeholder="Enter your weight (kg)" required>
+
+            <button class="calc" onclick="calculateBMI()">Calculate BMI</button>
+            <button class="reset" onclick="resetForm()">Reset</button>
+
+            <div class="result" id="result">
+                <div class="bmi-value" id="bmi">0.0</div>
+                <div id="status">Normal</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
